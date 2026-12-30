@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ofertas selecionadas com links de afiliado da Shopee.">
+    <title>Ofertas em destaque</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Ofertas em destaque, início">
+        <span class="brand-mark" aria-hidden="true">O</span>
+        <span>Ofertas em destaque</span>
+      </a>
+      <span class="header-note">Seleção de ofertas</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Achados para o dia a dia</p>
+        <h1>Boas ofertas, sem complicação.</h1>
+        <p class="hero-copy">Uma seleção de produtos com acesso direto à loja.</p>
+        <p class="disclosure">
+          Este site contém links de afiliado. Podemos receber uma comissão por compras
+          feitas pelos links, sem custo extra para você. Preços e disponibilidade
+          podem mudar; confira os detalhes na Shopee.
+        </p>
+      </section>
+
+      <section class="offers-section" aria-labelledby="offers-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Encontrados para você</p>
+            <h2 id="offers-title">Ofertas</h2>
+          </div>
+          <label class="search">
+            <span class="visually-hidden">Buscar ofertas</span>
+            <input id="search" type="search" placeholder="Buscar produto..." autocomplete="off">
+          </label>
+        </div>
+        <div id="status" class="status" role="status" aria-live="polite">Carregando ofertas...</div>
+        <div id="offers" class="offers-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>As compras são realizadas diretamente na Shopee. Consulte os termos e condições da loja.</p>
+    </footer>
+  </body>
+</html>
