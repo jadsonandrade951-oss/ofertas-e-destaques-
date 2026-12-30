@@ -60,6 +60,7 @@ function parseCsv(text) {
     const affiliateUrl = new URL(record.affiliate_url);
     const isShopeeDomain =
       affiliateUrl.hostname === "shope.ee" ||
+      affiliateUrl.hostname === "collshp.com" ||
       affiliateUrl.hostname.endsWith(".shopee.com.br") ||
       affiliateUrl.hostname === "shopee.com.br";
     if (affiliateUrl.protocol !== "https:" || !isShopeeDomain) {
